@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/GardenPlanner/GardenPlanner.csproj" />
+  <Project Path="tests/GardenPlanner.Tests/GardenPlanner.Tests.csproj" />
+</Solution>
